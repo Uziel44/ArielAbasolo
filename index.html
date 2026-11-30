@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Ariel Abasolo | Agrimensura e ingeniería civil en Córdoba</title>
+  <meta name="description" content="Ing. Civil Ariel E. Abasolo (M.P. 4612/X). Mensuras, relevamientos, obras civiles, fibra óptica, trámites y habilitaciones en la provincia de Córdoba.">
+  <meta name="author" content="Ariel Eduardo Abasolo">
+  <meta name="theme-color" content="#12171d">
+  <!-- Al publicar: agregar <link rel="canonical"> y og:url, y pasar og:image a URL absoluta -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Ariel Abasolo | Agrimensura e ingeniería civil en Córdoba">
+  <meta property="og:description" content="Mensuras, obras civiles, trámites y habilitaciones en la provincia de Córdoba.">
+  <meta property="og:image" content="img/hero-agrimensura.jpg">
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Ing. Ariel Eduardo Abasolo",
+    "description": "Agrimensura, ingeniería civil, trámites y habilitaciones de obra.",
+    "telephone": "+54-9-351-513-0627",
+    "email": "arieleabasolo@gmail.com",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Córdoba, Argentina" },
+    "knowsAbout": ["Mensuras", "Relevamientos topográficos", "Dirección de obra", "Redes de fibra óptica", "Habilitación de obras"]
+  }
+  </script>
+
+  <!-- Efectos: GSAP (entradas, parallax) y Lenis (scroll suave). Si fallan, el sitio se ve igual. -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+  <!-- =============================== NAV =============================== -->
+  <header class="header" data-header data-scrolled="false">
+    <div class="container header__bar">
+      <a href="#inicio" class="brand" aria-label="Ariel Abasolo, ir al inicio">
+        <img src="logo.jpg" alt="" class="brand__logo" width="506" height="276">
+        <span class="brand__text">
+          <strong>Ariel Abasolo</strong>
+          <span>Ingeniero civil</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#servicios" class="nav__link" data-nav-link>Servicios</a>
+        <a href="#sobre-mi" class="nav__link" data-nav-link>Sobre mí</a>
+        <a href="#agrimensura" class="nav__link" data-nav-link>Agrimensura</a>
+        <a href="#ingenieria" class="nav__link" data-nav-link>Ingeniería civil</a>
+        <a href="#obras" class="nav__link" data-nav-link>Obras</a>
+        <a href="#contacto" class="btn btn--gold btn--sm">Contacto</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="menu-movil" class="mobile-menu" data-mobile-menu data-open="false">
+      <div>
+        <nav class="container mobile-menu__list" aria-label="Navegación móvil">
+          <a href="#servicios" data-nav-link>Servicios</a>
+          <a href="#sobre-mi" data-nav-link>Sobre mí</a>
+          <a href="#agrimensura" data-nav-link>Agrimensura</a>
+          <a href="#ingenieria" data-nav-link>Ingeniería civil</a>
+          <a href="#obras" data-nav-link>Obras</a>
+          <a href="#contacto" class="btn btn--gold">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- =============================== HERO =============================== -->
+    <section id="inicio" class="hero" data-hero>
+      <div class="hero__media" data-hero-media>
+        <picture>
+          <source media="(max-width: 760px)" srcset="img/hero-agrimensura-movil.jpg">
+          <img src="img/hero-agrimensura.jpg" alt="Receptor GNSS sobre trípode relevando un campo" width="1920" height="1281" fetchpriority="high">
+        </picture>
+      </div>
+
+      <div class="hero__frame encuadre" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <!-- TÍTULO PROVISORIO: reemplazar el texto del h1 por el definitivo -->
+        <h1 data-hero-item>Agrimensura e ingeniería civil en Córdoba</h1>
+        <p class="hero__lead" data-hero-item>
+          Mensuras, relevamientos, obras y habilitaciones, con más de 20 años de trayectoria en obra pública, privada e infraestructura.
+        </p>
+        <div class="hero__actions" data-hero-item>
+          <a class="btn btn--gold" data-whatsapp="Hola Ariel, quiero consultar por una mensura." href="https://wa.me/5493515130627" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+          <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+
+      <a href="#servicios" class="hero__hint" aria-label="Bajar a servicios">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v15m0 0-6-6m6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- =============================== SERVICIOS =============================== -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <h2>En qué puedo ayudarte</h2>
+          <p>Medir el terreno, proyectar la obra y dejar los papeles en regla, con un mismo responsable profesional.</p>
+        </header>
+
+        <div class="services" data-reveal-group>
+          <article class="service" data-reveal>
+            <a href="#agrimensura" class="service__media encuadre">
+              <img src="img/serv-agrimensura.jpg" alt="Nivel topográfico sobre trípode en un campo" width="800" height="1067" loading="lazy">
+              <h3 class="placa">Agrimensura</h3>
+            </a>
+            <p>Para saber dónde empieza y dónde termina tu terreno: mensuras, amojonamientos, relevamientos y replanteos.</p>
+            <a href="#agrimensura" class="link">Ver agrimensura</a>
+          </article>
+
+          <article class="service" data-reveal>
+            <a href="#ingenieria" class="service__media encuadre">
+              <img src="img/serv-ingenieria.jpg" alt="Edificio en construcción con grúas" width="800" height="1176" loading="lazy">
+              <h3 class="placa">Ingeniería civil</h3>
+            </a>
+            <p>Proyecto, ejecución y dirección de obras: viviendas, locales comerciales, infraestructura urbana y vial.</p>
+            <a href="#ingenieria" class="link">Ver ingeniería civil</a>
+          </article>
+
+          <article class="service" data-reveal>
+            <a href="#habilitaciones" class="service__media encuadre">
+              <img src="img/serv-tramites.jpg" alt="Planos de obra apilados sobre una mesa" width="800" height="1067" loading="lazy">
+              <h3 class="placa">Trámites y habilitaciones</h3>
+            </a>
+            <p>Ingeniería legal: visaciones, permisos y firma de documentación técnica ante organismos provinciales y municipales.</p>
+            <a href="#habilitaciones" class="link">Ver habilitaciones</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== SOBRE MÍ =============================== -->
+    <section id="sobre-mi" class="section section--niebla">
+      <div class="container">
+        <div class="about">
+          <figure class="about__photo encuadre" data-reveal="left">
+            <img src="img/ariel.jpg" alt="Ingeniero Ariel Eduardo Abasolo" width="401" height="401" loading="lazy">
+            <figcaption class="placa">Ariel E. Abasolo<small>M.P. 4612/X</small></figcaption>
+          </figure>
+
+          <div class="about__text" data-reveal>
+            <h2>Sobre mí</h2>
+            <p>Soy ingeniero civil por la Universidad Nacional de Córdoba, con más de 20 años de trayectoria en obra pública, privada e infraestructura.</p>
+            <p>Desde 2020 soy representante técnico de las obras de fibra óptica de CLARO Argentina en la provincia de Córdoba, donde llevo la gestión integral de los proyectos: documentación, permisos, contratistas y supervisión en campo.</p>
+            <p>Antes dirigí obras municipales, fui representante técnico de la Regional I de Consorcios Camineros, la más grande de la provincia, y trabajé como profesional independiente en Punilla Norte haciendo mensuras y obras privadas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== AGRIMENSURA =============================== -->
+    <section id="agrimensura" class="section">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <h2>Servicio de agrimensura</h2>
+          <p>Antes de comprar, construir, vender o dividir, conviene tener claro qué dice el terreno y qué dicen los papeles.</p>
+        </header>
+
+        <div class="survey">
+          <figure class="survey__media encuadre" data-reveal="left">
+            <img src="img/agri-estacion-total.jpg" alt="Estación total montada sobre su base" width="1100" height="735" loading="lazy" data-gallery-image>
+            <figcaption class="placa" data-gallery-caption>Estación total</figcaption>
+          </figure>
+
+          <div class="accordion" data-accordion data-reveal>
+            <article class="accordion__item">
+              <h3>
+                <button type="button" class="accordion__trigger" id="t-mensura" aria-controls="p-mensura" aria-expanded="true"
+                  data-img="img/agri-estacion-total.jpg" data-alt="Estación total montada sobre su base" data-caption="Estación total">
+                  Mensura de terrenos
+                </button>
+              </h3>
+              <div class="accordion__panel" id="p-mensura" role="region" aria-labelledby="t-mensura" data-open="true">
+                <div>
+                  <p>Medición del inmueble y confección del plano de mensura.</p>
+                  <ul class="checklist">
+                    <li>Relevamiento del terreno y de lo construido</li>
+                    <li>Comparación con el título y los antecedentes catastrales</li>
+                    <li>Plano de mensura y presentación para su visación</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="accordion__item">
+              <h3>
+                <button type="button" class="accordion__trigger" id="t-mojones" aria-controls="p-mojones" aria-expanded="false"
+                  data-img="img/agri-estacas.jpg" data-alt="Técnico trabajando con instrumento y estacas de replanteo" data-caption="Límites en el terreno">
+                  Amojonamiento y deslinde
+                </button>
+              </h3>
+              <div class="accordion__panel" id="p-mojones" role="region" aria-labelledby="t-mojones" data-open="false">
+                <div>
+                  <p>Los límites de tu propiedad, marcados en el lugar.</p>
+                  <ul class="checklist">
+                    <li>Ubicación y colocación de mojones</li>
+                    <li>Verificación de medidas y linderos</li>
+                    <li>Respaldo técnico ante dudas con una línea divisoria</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="accordion__item">
+              <h3>
+                <button type="button" class="accordion__trigger" id="t-relevo" aria-controls="p-relevo" aria-expanded="false"
+                  data-img="img/agri-gnss.jpg" data-alt="Operador con receptor GNSS en una obra" data-caption="Receptor GNSS">
+                  Relevamientos topográficos
+                </button>
+              </h3>
+              <div class="accordion__panel" id="p-relevo" role="region" aria-labelledby="t-relevo" data-open="false">
+                <div>
+                  <p>Información del terreno para proyectar sobre datos reales.</p>
+                  <ul class="checklist">
+                    <li>Planialtimetría, niveles y pendientes</li>
+                    <li>Relevamiento para obras, caminos y redes de servicios</li>
+                    <li>Entrega de planos en AutoCAD</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="accordion__item">
+              <h3>
+                <button type="button" class="accordion__trigger" id="t-replanteo" aria-controls="p-replanteo" aria-expanded="false"
+                  data-img="img/agri-controlador.jpg" data-alt="Técnico consultando el controlador de datos junto al jalón" data-caption="Controlador de datos">
+                  Replanteo de obra
+                </button>
+              </h3>
+              <div class="accordion__panel" id="p-replanteo" role="region" aria-labelledby="t-replanteo" data-open="false">
+                <div>
+                  <p>El proyecto pasa del plano al terreno antes de empezar a construir.</p>
+                  <ul class="checklist">
+                    <li>Marcación de ejes, niveles y retiros</li>
+                    <li>Control durante el avance de la obra</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <div class="accordion__after">
+              <p>Para la primera consulta sirve tener a mano la ubicación, el número de cuenta o nomenclatura catastral y la escritura o boleto.</p>
+              <a class="btn btn--dark" data-whatsapp="Hola Ariel, quiero consultar por un trabajo de agrimensura." href="https://wa.me/5493515130627" target="_blank" rel="noopener">Consultar por agrimensura</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== INGENIERÍA CIVIL =============================== -->
+    <section id="ingenieria" class="section section--dark">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <h2>Servicios de ingeniería civil</h2>
+          <p>Experiencia en campo y en el escritorio: la obra se ejecuta bien y además queda habilitada.</p>
+        </header>
+
+        <article class="feature">
+          <figure class="feature__media encuadre" data-reveal="left">
+            <img src="img/ing-fibra.jpg" alt="Operario trasladando un rollo de cable para tendido de red" width="1100" height="735" loading="lazy">
+          </figure>
+          <div class="feature__text" data-reveal>
+            <h3>Obras de extensión y ampliación de la red de fibra óptica</h3>
+            <p>Representación técnica de obras de red en toda la provincia de Córdoba, en zonas urbanas y rurales.</p>
+            <ul class="checklist">
+              <li>Responsabilidad técnica de la obra</li>
+              <li>Coordinación de contratistas y supervisión en campo</li>
+              <li>Documentación técnica y legal de cada proyecto</li>
+              <li>Permisos de traza ante vialidad y municipios</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature feature--reverse" id="habilitaciones">
+          <figure class="feature__media encuadre" data-reveal="right">
+            <img src="img/ing-habilitacion.jpg" alt="Manos completando una planilla sobre planos, en obra" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="feature__text" data-reveal>
+            <h3>Habilitación de obras</h3>
+            <p>Gestión de permisos y cumplimiento normativo para que la obra pueda ejecutarse y entrar en servicio.</p>
+            <ul class="checklist">
+              <li>Firma y habilitación de obras</li>
+              <li>Tramitación de permisos y visaciones</li>
+              <li>Aptos eléctricos</li>
+              <li>Seguimiento del expediente y trato con el organismo</li>
+            </ul>
+            <ul class="organisms" aria-label="Organismos ante los que gestiono">
+              <li>DAEP</li>
+              <li>Vialidad Provincial</li>
+              <li>Catastro</li>
+              <li>Municipios</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="more" data-reveal-group>
+          <div data-reveal>
+            <h3>Obras privadas</h3>
+            <p>Proyecto y ejecución de viviendas, departamentos y locales comerciales.</p>
+          </div>
+          <div data-reveal>
+            <h3>Obras urbanas</h3>
+            <p>Redes de agua potable y cloacas, espacios deportivos y obra pública municipal.</p>
+          </div>
+          <div data-reveal>
+            <h3>Obras viales</h3>
+            <p>Proyectos de conservación y mejora de caminos, inspección y control de mantenimiento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== OBRAS =============================== -->
+    <section id="obras" class="section section--niebla">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <h2>Obras y proyectos</h2>
+          <p>Algunos de los trabajos de mi trayectoria.</p>
+        </header>
+
+        <!-- Las fotos son ilustrativas: al reemplazarlas por fotos reales, borrar el <span class="tag"> -->
+        <div class="works" data-reveal-group>
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-fibra.jpg" alt="Cables y caja de empalme de fibra óptica" width="1000" height="667" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Red de fibra óptica de CLARO</h3>
+            <p class="work__meta">Provincia de Córdoba, 2020 a hoy</p>
+            <p>Representación técnica de las obras de extensión y ampliación de la red.</p>
+          </article>
+
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-skatepark.jpg" alt="Pista de skate de hormigón" width="1000" height="667" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Pista de skate</h3>
+            <p class="work__meta">Capilla del Monte</p>
+            <p>Proyecto, provisión de materiales y ejecución.</p>
+          </article>
+
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-agua.jpg" alt="Cañería de agua con válvulas dentro de una zanja" width="1000" height="588" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Ampliación de red de agua potable</h3>
+            <p class="work__meta">La Cumbre</p>
+            <p>Proyecto de ampliación de la red.</p>
+          </article>
+
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-vial.jpg" alt="Máquina pavimentadora trabajando en una calle" width="1000" height="563" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Conservación y mejora vial</h3>
+            <p class="work__meta">Regional I, 2008 a 2012</p>
+            <p>Proyectos, inspección técnica y control de mantenimiento de caminos terciarios.</p>
+          </article>
+
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-cloacas.jpg" alt="Cañería colocada en una zanja" width="1000" height="561" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Redes cloacales</h3>
+            <p class="work__meta">Córdoba, Santa Fe y San Juan, 1999 a 2002</p>
+            <p>Proyectos y cálculos de redes para distintas ciudades.</p>
+          </article>
+
+          <article class="work" data-reveal>
+            <div class="work__media encuadre">
+              <img src="img/obra-privada.jpg" alt="Operarios trabajando en un edificio en construcción" width="1000" height="667" loading="lazy">
+              <span class="tag">Imagen ilustrativa</span>
+            </div>
+            <h3>Viviendas, departamentos y locales</h3>
+            <p class="work__meta">Punilla Norte, 2015 a 2020</p>
+            <p>Mensuras y ejecución de obras privadas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== CONTACTO =============================== -->
+    <section id="contacto" class="section section--acero">
+      <div class="container contact">
+        <div class="contact__info" data-reveal>
+          <h2>Contame tu proyecto</h2>
+          <p>Decime dónde es y qué necesitás resolver. Con eso vemos el alcance y los pasos a seguir.</p>
+
+          <ul class="contact__list">
+            <li><span>Teléfono y WhatsApp</span><a href="tel:+5493515130627">0351 15 513-0627</a></li>
+            <li><span>Correo</span><a href="mailto:arieleabasolo@gmail.com">arieleabasolo@gmail.com</a></li>
+            <li><span>Zona de trabajo</span>Provincia de Córdoba, Argentina</li>
+          </ul>
+        </div>
+
+        <form class="form" data-form action="mailto:arieleabasolo@gmail.com" method="post" enctype="text/plain" data-reveal>
+          <div class="field">
+            <label for="f-nombre">Nombre y apellido</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre">
+            <p class="field__error" id="e-nombre"></p>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="f-telefono">Teléfono</label>
+              <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" required aria-describedby="e-telefono">
+              <p class="field__error" id="e-telefono"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Correo (opcional)</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+              <p class="field__error" id="e-email"></p>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="f-servicio">Servicio</label>
+              <select id="f-servicio" name="servicio">
+                <option>Agrimensura</option>
+                <option>Ingeniería civil / obra</option>
+                <option>Fibra óptica</option>
+                <option>Trámites y habilitaciones</option>
+                <option>Otra consulta</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-localidad">Localidad (opcional)</label>
+              <input id="f-localidad" name="localidad" type="text" autocomplete="address-level2">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-mensaje">Mensaje</label>
+            <textarea id="f-mensaje" name="mensaje" rows="4" required aria-describedby="e-mensaje"></textarea>
+            <p class="field__error" id="e-mensaje"></p>
+          </div>
+
+          <div class="form__actions">
+            <button type="submit" class="btn btn--gold" value="whatsapp">Enviar por WhatsApp</button>
+            <button type="submit" class="btn btn--line" value="email">Enviar por correo</button>
+          </div>
+          <p class="form__status" data-form-status role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============================== FOOTER =============================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img src="logo.jpg" alt="Logo de Ariel Abasolo" class="footer__logo" width="506" height="276" loading="lazy">
+          <p><strong>Ing. Ariel Eduardo Abasolo</strong><br>Ingeniero civil, M.P. 4612/X</p>
+        </div>
+
+        <nav aria-label="Mapa del sitio">
+          <h2>Secciones</h2>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#agrimensura">Agrimensura</a></li>
+            <li><a href="#ingenieria">Ingeniería civil</a></li>
+            <li><a href="#obras">Obras</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="https://wa.me/5493515130627" target="_blank" rel="noopener">WhatsApp 0351 15 513-0627</a></li>
+            <li><a href="mailto:arieleabasolo@gmail.com">arieleabasolo@gmail.com</a></li>
+            <li>Córdoba, Argentina</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <p>&copy; <span data-current-year>2026</span> Ariel Eduardo Abasolo. Todos los derechos reservados.</p>
+        <p><a href="https://web.plexi.com.ar" target="_blank" rel="noopener">Desarrollo web por Plexiweb</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5493515130627" data-whatsapp="Hola Ariel, quiero hacer una consulta." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.83 9.83 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>
+  </a>
+
+  <button type="button" class="scroll-top" data-scroll-top data-visible="false" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20V5m0 0-6 6m6-6 6 6"/></svg>
+  </button>
+</body>
+</html>

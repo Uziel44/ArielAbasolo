@@ -1,0 +1,21 @@
+Fotos ilustrativas de stock (licencias Unsplash / Pexels, uso comercial sin atribucion obligatoria).
+No son obras ni equipos de Ariel: reemplazar por fotos propias cuando esten disponibles.
+ariel.jpg: foto extraida del CV.
+
+hero-agrimensura.jpg  <-  https://images.unsplash.com/photo-1628158088936-68ccaaa400dc
+hero-agrimensura-movil.jpg  <-  https://images.unsplash.com/photo-1628158088936-68ccaaa400dc
+serv-agrimensura.jpg  <-  https://images.pexels.com/photos/20854824/pexels-photo-20854824/free-photo-of-telescope-on-tripod-on-field.jpeg
+serv-ingenieria.jpg  <-  https://images.pexels.com/photos/18162494/pexels-photo-18162494/free-photo-of-cranes-over-building-under-construction.jpeg
+serv-tramites.jpg  <-  https://images.unsplash.com/photo-1762146828422-50a8bd416d3c
+agri-estacion-total.jpg  <-  https://images.unsplash.com/photo-1778041582108-2e765e738c8a
+agri-estacas.jpg  <-  https://images.pexels.com/photos/5802821/pexels-photo-5802821.jpeg
+agri-gnss.jpg  <-  https://images.unsplash.com/photo-1628158088791-89567a8e84ec
+agri-controlador.jpg  <-  https://images.pexels.com/photos/24245275/pexels-photo-24245275/free-photo-of-man-in-helmet-goggles-and-mask-standing-with-device.jpeg
+ing-fibra.jpg  <-  https://images.pexels.com/photos/31832305/pexels-photo-31832305/free-photo-of-construction-worker-carrying-blue-cable-in-wellington.jpeg
+ing-habilitacion.jpg  <-  https://images.pexels.com/photos/544965/pexels-photo-544965.jpeg
+obra-fibra.jpg  <-  https://images.pexels.com/photos/11392632/pexels-photo-11392632.jpeg
+obra-skatepark.jpg  <-  https://images.unsplash.com/photo-1550602081-cfc32634c9bf
+obra-agua.jpg  <-  https://images.unsplash.com/photo-1693907986952-3cd372e4c9d8
+obra-vial.jpg  <-  https://images.unsplash.com/photo-1772852331753-fc11e83a7288
+obra-cloacas.jpg  <-  https://images.pexels.com/photos/37627673/pexels-photo-37627673/free-photo-of-drainage-pipe-installation-in-elk-grove-trench.jpeg
+obra-privada.jpg  <-  https://images.pexels.com/photos/36522599/pexels-photo-36522599/free-photo-of-construction-workers-on-industrial-building-site.jpeg
