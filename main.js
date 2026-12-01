@@ -1,5 +1,5 @@
 /**
- * ARIEL ABASOLO — Interacciones de la landing
+ * INGENIERÍA Y AGRIMENSURA — Interacciones de la landing
  *
  * Mismos efectos que la web de referencia (Electro Test), en un solo archivo y
  * sin build: scroll suave, header dinámico, menú móvil, scrollspy, barra de
@@ -12,8 +12,8 @@
 (() => {
   'use strict';
 
-  const WHATSAPP = '5493515130627';
-  const EMAIL = 'arieleabasolo@gmail.com';
+  const WHATSAPP = '5490000000000'; // reemplazar por el número real
+  const EMAIL = 'contacto@example.com'; // reemplazar por el correo real
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
@@ -335,7 +335,7 @@
 
       const data = Object.fromEntries(new FormData(form));
       const text = [
-        'Hola Ariel, te escribo desde la web.',
+        'Hola, te escribo desde la web.',
         `Nombre: ${data.nombre.trim()}`,
         `Teléfono: ${data.telefono.trim()}`,
         data.email.trim() && `Correo: ${data.email.trim()}`,

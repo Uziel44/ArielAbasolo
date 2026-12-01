@@ -1,6 +1,5 @@
-Fotos ilustrativas de stock (licencias Unsplash / Pexels, uso comercial sin atribucion obligatoria).
-No son obras ni equipos de Ariel: reemplazar por fotos propias cuando esten disponibles.
-ariel.jpg: foto extraida del CV.
+Fotos ilustrativas de stock (licencias Unsplash / Pexels).
+Reemplazar por fotos propias cuando esten disponibles.
 
 hero-agrimensura.jpg  <-  https://images.unsplash.com/photo-1628158088936-68ccaaa400dc
 hero-agrimensura-movil.jpg  <-  https://images.unsplash.com/photo-1628158088936-68ccaaa400dc
@@ -19,3 +18,4 @@ obra-agua.jpg  <-  https://images.unsplash.com/photo-1693907986952-3cd372e4c9d8
 obra-vial.jpg  <-  https://images.unsplash.com/photo-1772852331753-fc11e83a7288
 obra-cloacas.jpg  <-  https://images.pexels.com/photos/37627673/pexels-photo-37627673/free-photo-of-drainage-pipe-installation-in-elk-grove-trench.jpeg
 obra-privada.jpg  <-  https://images.pexels.com/photos/36522599/pexels-photo-36522599/free-photo-of-construction-workers-on-industrial-building-site.jpeg
+profesional.jpg  <-  https://images.pexels.com/photos/8961004/pexels-photo-8961004.jpeg
